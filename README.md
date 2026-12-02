@@ -83,16 +83,4 @@ Inspired by traditional Jain temple architecture, Rajputana palaces, antique gol
 
 ---
 
-## 🚀 Running Locally
-
-```bash
-# Install dependencies
-npm install
-
-# Start local development server
-npm run dev
-
-# Build for production
-npm run build
-```
 
