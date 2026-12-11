@@ -73,13 +73,6 @@ Inspired by traditional Jain temple architecture, Rajputana palaces, antique gol
 
 ---
 
-## 🛠️ Technology Stack
-- **Framework**: React 18 + TypeScript + Vite
-- **Styling**: Tailwind CSS with custom metallic gold gradients and antique foil effects
-- **Animations**: Framer Motion
-- **Icons**: Lucide React + Custom SVG Traditional Motifs
-- **Celebration Effects**: Canvas Confetti (Royal Gold & Rose Petal Shower)
-- **Audio**: Web Audio API Classical Shehnai Synthesis
 
 ---
 
